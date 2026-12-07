@@ -1,26 +1,2 @@
-## Hi there 👋
-
-<!--
-**ankithkunduru/ankithkunduru** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
-My name is Ankith, I'm an Electrical and Computer Engineering student at Rutgers - Class of 2027
-
-🧠🤖 I am interested in neural engineering and prosthetics, and currently looking for a research position.
-
-🚗☀️ I'm a member of the Rutgers Solar Car Club (we build a fully solar-powered road-legal car to race at the end of the year).
-
-🖥️🧠 This summer I worked as an intern in a lab researching visual prosthesis and modeling the primary visual cortex - Computational Systems and Neuroscience Group (CSNG), Charles University, Prague.
-
-🎸🎹 I also play the guitar and I'm learning the piano right now.
+## I want to use neural engineering to help transform lives.
+Here's what I've done so far.

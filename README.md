@@ -1,2 +1,2 @@
-## I want to use neural engineering to help transform lives.
+## I want transform lives with neural technology.
 Here's what I've done so far.
